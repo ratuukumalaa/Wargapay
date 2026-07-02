@@ -1,5 +1,0 @@
-{
-  "$schema": "https://railpack.com/schema.json",
-  "provider": "php",
-  "phpVersion": "8.1"
-}
